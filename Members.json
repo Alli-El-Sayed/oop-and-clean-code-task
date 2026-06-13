@@ -1,0 +1,9 @@
+[
+    {
+        "id": "1",
+        "name": "Ali",
+        "email": "aliElsayed@gmail.com",
+        "membership_type": "student",
+        "borrowed_books": []
+    }
+]
